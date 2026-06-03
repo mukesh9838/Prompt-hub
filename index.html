@@ -390,7 +390,7 @@
     <button class="tab" data-cat="code"><span class="tab-icon">💻</span> Code</button>
     <button class="tab" data-cat="business"><span class="tab-icon">📊</span> Business</button>
     <button class="tab" data-cat="creative"><span class="tab-icon">🎨</span> Creative</button>
-    <button class="tab" data-cat="analysis"><span class="tab-icon">🔍</span> Analysis</button>
+    <button class="tab" data-cat="photo"><span class="tab-icon">📸</span> Photo Editing</button>    <button class="tab" data-cat="analysis"><span class="tab-icon">🔍</span> Analysis</button>
     <button class="tab" data-cat="social"><span class="tab-icon">📱</span> Social Media</button>
     <button class="tab" data-cat="learning"><span class="tab-icon">📚</span> Learning</button>
     <button class="tab" data-cat="custom"><span class="tab-icon">⚡</span> Custom</button>
@@ -451,6 +451,51 @@
 const categories = {
   writing: [
     { label: "✍️ Blog Post Introduction", prompt: "Write a compelling blog post introduction about: {input}. Make it hook the reader immediately, establish why this topic matters, and preview what they'll learn." },
+    photo: [
+  {
+    label: "✨ Professional Portrait",
+    prompt: "Transform this photo into a professional portrait. Enhance lighting, improve skin naturally, increase sharpness, maintain exact facial identity, add cinematic depth, professional color grading, ultra realistic."
+  },
+
+  {
+    label: "🌃 Cinematic Background",
+    prompt: "Keep the subject exactly the same. Replace background with: {input}. Add cinematic lighting, realistic shadows, depth of field, professional photography look."
+  },
+
+  {
+    label: "👔 Change Outfit",
+    prompt: "Keep the face 100% unchanged. Change outfit to: {input}. Maintain realistic fabric texture, lighting, body proportions and identity."
+  },
+
+  {
+    label: "🎨 Instagram Style",
+    prompt: "Transform this image into an Instagram premium aesthetic style. Preserve identity. Improve colors, lighting, composition and overall visual appeal."
+  },
+
+  {
+    label: "🏍️ Luxury Lifestyle",
+    prompt: "Place the subject in a luxury lifestyle setting: {input}. Maintain exact facial features and realistic appearance."
+  },
+
+  {
+    label: "📷 AI Photo Editor",
+    prompt: "Edit this image according to the following requirements: {input}. Keep facial identity exactly the same. Maintain realism and natural appearance."
+  }
+],
+    {
+  label: "🌙 Dark Moody Portrait",
+  prompt: "Create a dark cinematic portrait. Black background, rim light from behind, dramatic shadows, ultra realistic photography, preserve identity perfectly."
+},
+
+{
+  label: "💪 Gym Transformation",
+  prompt: "Transform the subject into a professional fitness model. Preserve identity. Athletic physique, gym environment, realistic lighting and natural appearance."
+},
+
+{
+  label: "🎬 Movie Poster",
+  prompt: "Convert this image into a Hollywood movie poster. Subject remains unchanged. Add cinematic atmosphere, title area and dramatic lighting."
+}
     { label: "📧 Professional Email", prompt: "Write a professional email about: {input}. Keep it clear, concise, and action-oriented with a proper subject line." },
     { label: "📄 Essay Outline", prompt: "Create a detailed essay outline for the topic: {input}. Include thesis, main arguments, supporting points, and conclusion structure." },
     { label: "🔁 Rewrite & Improve", prompt: "Rewrite and significantly improve this text: {input}. Enhance clarity, flow, word choice, and impact while keeping the core message." },
